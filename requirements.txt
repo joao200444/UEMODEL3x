@@ -1,0 +1,4 @@
+pywebview>=4.4
+cryptography>=42.0
+pillow>=10.0
+pyzstd>=0.15
